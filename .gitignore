@@ -1,0 +1,25 @@
+# Python build and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+# Local settings, secrets and archives
+.env
+.env.*
+*.pem
+*.key
+*.zip
+.vscode/
+.idea/
+# Local case material and generated outputs (never publish real evidence)
+data/cases/
+data/raw/
+evidence/
+outputs/
+reports/

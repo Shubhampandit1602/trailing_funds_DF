@@ -1,0 +1,9 @@
+# Source code and documentation
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+
+# Preserve future synthetic demonstration fixtures
+demo/data/** -text
+*.xlsx binary
